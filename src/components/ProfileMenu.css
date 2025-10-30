@@ -1,0 +1,45 @@
+.profile-menu {
+  position: relative;
+  display: inline-block;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.profile-name {
+  background-color: #2a2a2a;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+  position: relative;
+  right: 20px;
+  top: -10px;
+}
+
+.profile-name:hover {
+  background-color: #3b3b3b;
+}
+
+.dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background-color: #D0E3C4;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  padding: 8px 0;
+  min-width: 120px;
+  z-index: 10;
+}
+
+.dropdown p {
+  padding: 10px;
+  margin: 0;
+  color: black;
+  transition: 0.2s;
+}
+
+.dropdown p:hover {
+  background-color: #AEC3B0;
+ color:white;
+}

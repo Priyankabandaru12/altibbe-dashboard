@@ -1,0 +1,41 @@
+
+
+.stat-card {
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: scale(1.05);
+}
+
+.stat-title {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* --- background colors for each card --- */
+.blue {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+
+.green {
+  background: linear-gradient(135deg, #10b981, #065f46);
+}
+
+.purple {
+  background: linear-gradient(135deg, #8b5cf6, #5b21b6);
+}
+
+.pink {
+  background: linear-gradient(135deg, #ec4899, #be185d);
+}
